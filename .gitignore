@@ -1,0 +1,4 @@
+node_modules/
+matches.json
+.env
+.DS_Store
